@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import streamlit as st
 from dotenv import load_dotenv
 from PyPDF2 import PdfReader
@@ -246,7 +248,7 @@ def main():
             type=['pdf', 'docx']
         )
 
-        st.subheader("Actions")
+        st.subheader("Recomendation")
         
         # Generate Quiz Button
         
